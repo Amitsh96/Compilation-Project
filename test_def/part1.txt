@@ -1,0 +1,16 @@
+def test3(par1 int:p1; par2 char: p2; par3 real:p3): returns
+char
+	var
+		type char: temp: 'z';
+	begin
+		if p3 == p1/5:
+		begin
+			temp = 'x';
+		end
+		else:
+		begin
+			temp = 'y';
+			p2 = temp ;
+		end
+	return temp;
+end

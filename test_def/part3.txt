@@ -1,0 +1,22 @@
+def S15(par1 char: c): returns int
+var
+	type char: x1:'m';
+	type int: x2:7;
+begin
+	if x1 != c or x2 > 77:
+		x2 = x2 – 1;
+	else:
+		x2 = x2 + 1;
+	return x2;
+end
+
+def_main_ ():
+var
+	type int: y1:5, y2;
+begin
+	while y1 <= 70:
+	begin
+		y2=call S15('k');
+		y1 = y2 + y1;
+	end
+end
